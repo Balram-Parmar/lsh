@@ -106,6 +106,3 @@ printf 'echo hi\npwd\nexit\n' | ./lsh
 - The test suite covers external commands, builtins, `cd`, empty input, long
   lines, large argument lists, `exit`, and EOF handling.
 
-## Author
-
-xor
