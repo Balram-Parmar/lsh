@@ -1,0 +1,9 @@
+# Build artifacts
+/lsh
+*.o
+*.d
+
+# Editor and OS files
+*.swp
+*~
+.DS_Store
